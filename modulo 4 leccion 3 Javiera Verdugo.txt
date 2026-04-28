@@ -1,0 +1,9 @@
+
+
+El diagrama de clases realizado representa un sistema educacional básico, en el que se incluyen clases como Persona, Alumno, Profesor, Curso y Asignatura.
+
+En este se ve reflejado el uso de la herencia, donde Alumno y Profesor derivan de la clase Persona.
+
+Cada clase, además, contiene atributos y métodos, los cuales se representan con (-) para atributos y (+) para métodos.
+
+También se pueden observar las relaciones entre las clases, como la asignación de alumnos a cursos y la relación entre profesores y asignaturas.
